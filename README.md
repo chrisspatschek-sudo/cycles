@@ -15,11 +15,13 @@ Cycles is based on the concept "Exoplanetary Birthday" by Dr. Tobias Beuchert, D
 - **Installable as an app** on Android and iPhone, **works offline** once opened.
 - **No tracking** – every information you enter stays local on your device.
 
-Installing as an app, offline use and sharing need HTTPS. GitHub Pages provides it automatically.
+**Get a Preview here:** https://chrisspatschek-sudo.github.io/cycles/
 
-## Install on your phone
+For Installing it as an app and offline use you need HTTPS.
 
 Open Cycles once while you are online. After that, it also works without a connection.
+
+## Install on your phone
 
 ### iPhone and iPad
 
